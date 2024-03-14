@@ -1,5 +1,6 @@
 # Windows client
 > https://docs.bareos.org/TasksAndConcepts/TheWindowsVersionOfBareos.html
+> https://download.bareos.org/current/windows/winbareos-23.0.3~pre34.9a6c163ce-release-64-bit.exe
 
 ![image](https://github.com/CrazyKarpet/Backuping/assets/70370923/9c1d09df-ac4e-436e-8ea9-8c5f9775a0a2)
 
