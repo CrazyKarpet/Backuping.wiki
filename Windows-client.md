@@ -4,4 +4,6 @@
 
 ![image](https://github.com/CrazyKarpet/Backuping/assets/70370923/9c1d09df-ac4e-436e-8ea9-8c5f9775a0a2)
 
+C:\Windows\System32\drivers\etc\hosts
+
 ![image](https://github.com/CrazyKarpet/Backuping/assets/70370923/c81c43b0-8017-4e75-ac16-42c3268e1644)
